@@ -25,7 +25,7 @@ I also worked on setting up HTTPS using Certbot and connecting my domain to the 
 
 This project helped me get more comfortable using Linux and working with a web server. I also learned how HTTPS works and why securing a website's connection is important.
 
-Future Improvements
+## Future Improvements
 - Learn more about Linux server hardening.
 - Explore firewall configuration.
 - Improve server monitoring and logging.
